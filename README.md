@@ -1,6 +1,6 @@
 # Google Ads Transparency Scraper & Winning Creative Longevity API
 
-[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-FF9900?style=for-the-badge&logo=apify&logoColor=white)](https://apify.com/viktornovakuae/google-ads-transparency-spy)
+[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-FF9900?style=for-the-badge&logo=apify&logoColor=white)](https://apify.com/viktornovakuae/google-ads-transparency-spy?fpr=1q038u)
 [![MCP Ready](https://img.shields.io/badge/MCP-Ready-38BDF8?style=for-the-badge)](https://mcp.apify.com/?tools=viktornovakuae/google-ads-transparency-spy)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](./LICENSE)
 
@@ -37,6 +37,6 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```
 
 ## Related Workflows & Docs
-- **Run live in browser (Free demo included):** https://apify.com/viktornovakuae/google-ads-transparency-spy
+- **Run live in browser (Free demo included):** https://apify.com/viktornovakuae/google-ads-transparency-spy?fpr=1q038u
 - **n8n & Make.com Templates + Full 10-Tool Suite:** https://github.com/Viktornovakuae/apify-b2b-ai-n8n-actors
 - **Technical Deep Dive:** https://dev.to/viktornovakuae/reverse-engineering-winning-google-meta-ads-by-active-longevity-days-no-browser-needed-for-19em
